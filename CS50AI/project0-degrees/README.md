@@ -1,4 +1,4 @@
-# Project 0 — Degrees
+# CS50AI Project 0 — Search — Degrees
 
 ## 题目
 给定两位演员的 ID，找出连接他们的最短“六度分隔”路径，路径上每一步是一部两人共同出演的电影。

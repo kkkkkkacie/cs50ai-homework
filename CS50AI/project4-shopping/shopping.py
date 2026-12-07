@@ -1,4 +1,4 @@
-"""CS50AI Project 4 - Shopping (Q-learning).
+"""CS50AI Project 4 — Learning — Shopping (Q-learning)
 
 A small shopping environment: the agent visits items in order, each with a
 price and a value. At each item it may buy (pay price, gain value) or skip.

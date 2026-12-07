@@ -1,4 +1,4 @@
-"""CS50AI Project 6 - Attention
+"""CS50AI Project 6 — Language — Attention
 
 Scaled dot-product attention and multi-head attention implemented with the
 standard library only (matrices are nested lists).

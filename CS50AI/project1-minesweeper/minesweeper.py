@@ -1,4 +1,4 @@
-"""CS50AI Project 1 - Minesweeper (logic-based solver).
+"""CS50AI Project 1 — Knowledge — Minesweeper (logic-based solver)
 
 Uses sentences of the form "among these cells, exactly count are mines" plus
 simple logical inference to find safe moves and flag mines.

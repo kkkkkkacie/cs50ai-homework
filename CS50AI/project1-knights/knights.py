@@ -1,4 +1,4 @@
-"""CS50AI Project 1 - Knights (Knights and Knaves puzzle).
+"""CS50AI Project 1 — Knowledge — Knights (Knights and Knaves puzzle)
 
 Knights always tell the truth, knaves always lie.
 Given a set of statements of the form 'A says ...', determine who is a knight

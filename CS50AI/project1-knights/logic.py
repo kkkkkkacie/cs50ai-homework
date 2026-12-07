@@ -1,4 +1,4 @@
-""" propositional logic utilities for CS50AI Knights.
+"""Propositional logic utilities for CS50AI Project 1 — Knowledge — Knights.
 
 Represents sentences with Symbol, Not, And, Or, Implication, Biconditional.
 model_check uses brute-force truth-table enumeration.

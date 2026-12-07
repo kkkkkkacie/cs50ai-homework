@@ -1,4 +1,4 @@
-# Project 0 — Tic-Tac-Toe
+# CS50AI Project 0 — Search — Tic-Tac-Toe
 
 ## 题目
 实现一个永不失败的井字棋玩家。

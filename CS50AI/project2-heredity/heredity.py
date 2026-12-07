@@ -1,4 +1,4 @@
-"""CS50AI Project 2 - Heredity
+"""CS50AI Project 2 — Uncertainty — Heredity
 
 Bayesian network for gene inheritance and trait expression.
 Given evidence (who has the trait), compute posterior probabilities of each

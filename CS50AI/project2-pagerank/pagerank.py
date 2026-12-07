@@ -1,4 +1,4 @@
-"""CS50AI Project 2 - PageRank
+"""CS50AI Project 2 — Uncertainty — PageRank
 
 Compute page importance from a web graph by (a) random sampling and
 (b) iterative update until convergence.

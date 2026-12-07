@@ -1,4 +1,4 @@
-# Project 4 — Shopping
+# CS50AI Project 4 — Learning — Shopping
 
 ## 题目
 购物场景中，Agent 依次遇到商品，可选择购买（花钱、获得价值）或跳过，目标是最大化总收益。

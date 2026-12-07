@@ -1,4 +1,4 @@
-"""CS50AI Project 6 - Parser (CYK algorithm).
+"""CS50AI Project 6 — Language — Parser (CYK algorithm)
 
 Parses a sentence with a context-free grammar in Chomsky Normal Form.
 Rules file format (one rule per line):

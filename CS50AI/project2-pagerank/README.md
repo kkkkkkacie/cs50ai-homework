@@ -1,4 +1,4 @@
-# Project 2 — PageRank
+# CS50AI Project 2 — Uncertainty — PageRank
 
 ## 题目
 给定一组网页及链接关系，计算每个网页的重要性排名。

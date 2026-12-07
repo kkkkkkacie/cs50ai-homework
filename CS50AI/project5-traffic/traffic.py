@@ -1,4 +1,4 @@
-"""CS50AI Project 5 - Traffic
+"""CS50AI Project 5 — Neural Networks — Traffic
 
 Value iteration for a grid-world Markov decision process.
 The driver intends to move in a direction, but with 80% probability goes that

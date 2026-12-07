@@ -1,4 +1,4 @@
-# Project 6 — Parser
+# CS50AI Project 6 — Language — Parser
 
 ## 题目
 用上下文无关文法判断句子是否属于该语言，并输出语法树。

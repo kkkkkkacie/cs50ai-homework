@@ -1,4 +1,8 @@
-"""CS50AI Project 3 - Crossword puzzle data structures."""
+"""CS50AI Project 3 — Optimization — Crossword
+
+Data structures for the crossword puzzle: a Variable is a slot (across or
+down) in the grid, and Crossword loads the structure and word list.
+"""
 
 import sys
 from functools import lru_cache

@@ -1,4 +1,4 @@
-"""CS50AI Project 0 - Tic-Tac-Toe
+"""CS50AI Project 0 — Search — Tic-Tac-Toe
 
 Perfect Tic-Tac-Toe player using minimax with alpha-beta pruning.
 State is a 3x3 list of "X", "O", or None. X moves first.

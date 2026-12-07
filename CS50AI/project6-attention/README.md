@@ -1,4 +1,4 @@
-# Project 6 — Attention
+# CS50AI Project 6 — Language — Attention
 
 ## 题目
 实现 Transformer 的核心：缩放点积注意力与多头注意力。

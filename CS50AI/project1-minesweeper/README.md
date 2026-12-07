@@ -1,4 +1,4 @@
-# Project 1 — Minesweeper
+# CS50AI Project 1 — Knowledge — Minesweeper
 
 ## 题目
 用逻辑推理玩扫雷：根据已翻开格子周围的数字，找出安全格子和地雷。

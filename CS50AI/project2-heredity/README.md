@@ -1,4 +1,4 @@
-# Project 2 — Heredity
+# CS50AI Project 2 — Uncertainty — Heredity
 
 ## 题目
 根据一个家族中谁表现出某遗传特征，推断每个人的基因拷贝数（0/1/2）及是否表现特征的联合概率。

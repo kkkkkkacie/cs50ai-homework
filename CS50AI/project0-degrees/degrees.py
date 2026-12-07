@@ -1,4 +1,4 @@
-"""CS50AI Project 0 - Degrees
+"""CS50AI Project 0 — Search — Degrees
 
 Given two actor/actress IDs, find the shortest chain of co-starring movies
 connecting them (six degrees of separation). Uses breadth-first search over a

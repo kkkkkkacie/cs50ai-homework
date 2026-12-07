@@ -1,4 +1,4 @@
-# Project 3 — Crossword
+# CS50AI Project 3 — Optimization — Crossword
 
 ## 题目
 给定网格结构和词表，自动填满填字游戏。

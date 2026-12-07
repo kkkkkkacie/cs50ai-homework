@@ -1,4 +1,4 @@
-# Project 4 — Nim
+# CS50AI Project 4 — Learning — Nim
 
 ## 题目
 Nim 游戏：若干堆石子，两人轮流从某一堆取走至少一个；取走最后一个者胜。用强化学习训练 Agent。

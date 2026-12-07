@@ -1,4 +1,4 @@
-# Project 1 — Knights
+# CS50AI Project 1 — Knowledge — Knights
 
 ## 题目
 岛上的人要么是骑士（永远说真话），要么是骗子（永远说假话）。根据若干“A 说 ……”的陈述，判断每个人的身份。

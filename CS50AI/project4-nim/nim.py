@@ -1,4 +1,4 @@
-"""CS50AI Project 4 - Nim (Q-learning).
+"""CS50AI Project 4 — Learning — Nim (Q-learning)
 
 Train an agent to play Nim by self-play. State is a tuple of pile sizes;
 an action is (pile_index, number_to_remove), removing 1..max from one pile.
