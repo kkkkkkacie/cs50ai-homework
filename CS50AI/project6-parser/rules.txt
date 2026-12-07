@@ -1,0 +1,7 @@
+# 小型 CNF 文法示例
+S -> NP VP
+NP -> Det N
+VP -> V NP
+Det -> "the" | "a"
+N -> "dog" | "cat"
+V -> "chases" | "sees"
